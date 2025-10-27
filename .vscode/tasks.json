@@ -1,0 +1,61 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "PlatformIO Build",
+			"type": "shell",
+			"command": "platformio",
+			"args": [
+				"run"
+			],
+			"problemMatcher": [
+				"$platformio"
+			],
+			"group": "build"
+		},
+		{
+			"label": "PlatformIO Build",
+			"type": "shell",
+			"command": "python3",
+			"args": [
+				"run"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "PIO Build Python",
+			"type": "shell",
+			"command": "python3.11",
+			"args": [
+				"-m",
+				"platformio",
+				"run"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "PlatformIO Build Python3",
+			"type": "shell",
+			"command": "/usr/bin/python3",
+			"args": [
+				"run"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload Debug Version",
+			"type": "shell",
+			"command": "platformio",
+			"args": [
+				"run",
+				"--target",
+				"upload"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
